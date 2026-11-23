@@ -11,6 +11,7 @@ console.log("URL " + await page.url());
     const title2 = await page.title();
 console.log("Redirected Title " + title2);
 console.log("URL " + await page.url());   
+console.log("URL " + await page.url());  
 
 await page.goBack();
     const title3 = await page.title();
