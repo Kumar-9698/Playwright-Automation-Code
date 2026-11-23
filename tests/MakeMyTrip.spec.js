@@ -15,6 +15,7 @@ console.log("URL " + await page.url());
 await page.goBack();
     const title3 = await page.title();
 console.log("Afetr Go Back Title " + title3);
-console.log("URL " + await page.url());   
+console.log("URL " + await page.url());  
+console.log("Testing completed") 
 
 })
