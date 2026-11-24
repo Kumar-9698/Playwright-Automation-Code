@@ -1,0 +1,14 @@
+import { test, expect } from '@playwright/test';
+
+test('Launch Flipkart', async ({ page }) => {
+
+await page.goto('https://www.flipkart.com/');
+ title1 = await page.title();
+    console.log("Title1 " + title1);
+    console.log(await page.url)
+    console.log("Modified line for Merge conflicts 1");
+    console.log("Modified line for Merge conflicts 2");
+    console.log("Modified line for Merge conflicts 4 -- new line");
+    console.log("Modified line for Merge conflicts 3");
+
+})
