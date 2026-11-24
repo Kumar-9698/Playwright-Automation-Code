@@ -9,6 +9,8 @@ await page.goto('https://www.flipkart.com/');
     console.log("Modified line for Merge conflicts 1");
     console.log("Modified line for Merge conflicts 2");
     console.log("Modified line for Merge conflicts 4 -- new line");
+    console.log('New line to validate Merge conflict 01');
+    console.log('New line to validate Merge conflict 02')
     console.log("Modified line for Merge conflicts 3");
 
 })
