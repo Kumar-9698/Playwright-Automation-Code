@@ -1,0 +1,8 @@
+Title MakeMyTrip - #1 Travel Website 50% OFF on Hotels, Flights & Holiday
+URL https://www.makemytrip.com/
+Redirected Title Amazon.com. Spend less. Smile more.
+URL https://www.amazon.com/
+URL https://www.amazon.com/
+Afetr Go Back Title MakeMyTrip - #1 Travel Website 50% OFF on Hotels, Flights & Holiday
+URL https://www.makemytrip.com/
+Testing completed
